@@ -42,3 +42,7 @@ Copy `.env.example` to `.env.local` and fill values only when you connect a Supa
 
 ## License
 MIT for the starter code. Third-party dependencies retain their own licenses.
+
+
+## Cloudflare Pages
+Connected project: `iraq-mail` on the `main` branch. Static output directory: `apps/web/out`.
